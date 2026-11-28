@@ -1,0 +1,85 @@
+<section class="panel-card" aria-label="Current Order">
+  <div class="panel-header">
+    <span>Current Order (#104)</span>
+    <button
+      type="button"
+      class="btn-pos btn-pos--outline"
+      style="padding: 0.25rem 0.5rem; color: var(--md-danger)"
+    >
+      Clear
+    </button>
+  </div>
+
+  <ul class="cart-list">
+    <li class="cart-item">
+      <div>
+        <div style="font-weight: 600">Mango Juice (16oz)</div>
+        <small style="color: var(--md-muted)">₱25 x 2</small>
+      </div>
+      <div style="display: flex; align-items: center; gap: 0.5rem">
+        <div class="qty-stepper">
+          <button type="button" class="qty-btn" aria-label="Decrease">-</button>
+          <span class="qty-count">2</span>
+          <button type="button" class="qty-btn" aria-label="Increase">+</button>
+        </div>
+        <span style="font-weight: 700">₱50</span>
+      </div>
+    </li>
+
+    <li class="cart-item">
+      <div>
+        <div style="font-weight: 600">Mango Graham Oreo (16oz)</div>
+        <small style="color: var(--md-muted)">₱45 x 1</small>
+      </div>
+      <div style="display: flex; align-items: center; gap: 0.5rem">
+        <div class="qty-stepper">
+          <button type="button" class="qty-btn" aria-label="Decrease">-</button>
+          <span class="qty-count">1</span>
+          <button type="button" class="qty-btn" aria-label="Increase">+</button>
+        </div>
+        <span style="font-weight: 700">₱45</span>
+      </div>
+    </li>
+  </ul>
+
+  <div class="cart-footer">
+    <div
+      style="
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+      "
+    >
+      <span style="color: var(--md-muted); font-size: 0.85rem"
+        >Payment Method</span
+      >
+      <div style="display: flex; gap: 0.35rem; flex-wrap: wrap">
+        <button type="button" class="chip-btn is-active">Cash</button>
+        <button type="button" class="chip-btn">GCash</button>
+        <button type="button" class="chip-btn">Maya</button>
+      </div>
+    </div>
+
+    <div class="tender-row">
+      <label
+        for="cashTendered"
+        style="font-size: 0.82rem; color: var(--md-muted); white-space: nowrap"
+        >Cash Tendered (₱)</label
+      >
+      <input id="cashTendered" type="number" class="tender-input" value="100" />
+      <span
+        style="
+          color: var(--md-success);
+          font-weight: 700;
+          font-size: 0.82rem;
+          white-space: nowrap;
+        "
+        >Change: ₱5</span
+      >
+    </div>
+
+    <button type="button" class="btn-complete">Complete Sale • ₱95</button>
+  </div>
+</section>
