@@ -1,0 +1,288 @@
+<div class="product-cost-view">
+  <!-- Row 1: Inventory Stock Levels & Quick Expense Logging -->
+  <div class="row g-3 mb-3">
+    <!-- Inventory Stock Levels & Costs -->
+    <div class="col-12 col-lg-7">
+      <div class="card dashboard-card border-0 shadow-sm h-100">
+        <div class="card-body">
+          <h2 class="h6 fw-bold mb-3 text-dark">
+            Inventory Stock Levels &amp; Costs
+          </h2>
+          <div class="table-responsive">
+            <table class="table table-borderless align-middle mb-0 stock-table">
+              <thead>
+                <tr class="border-bottom text-dark">
+                  <th scope="col" class="ps-0 py-2">Item</th>
+                  <th scope="col" class="py-2">Current Stock</th>
+                  <th scope="col" class="py-2">Unit Cost</th>
+                  <th scope="col" class="pe-0 py-2">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-bottom">
+                  <td class="ps-0 py-2 fw-semibold text-dark">
+                    Cups (12oz, 16oz, 22oz)
+                  </td>
+                  <td class="py-2 text-dark">42 / 108 / 18 pcs</td>
+                  <td class="py-2 text-dark">
+                    &#8369;1.20 / &#8369;1.50 / &#8369;2.10
+                  </td>
+                  <td class="pe-0 py-2">
+                    <span
+                      class="badge rounded-pill status-badge status-badge--low"
+                      >Low Stock for 22oz</span
+                    >
+                  </td>
+                </tr>
+                <tr class="border-bottom">
+                  <td class="ps-0 py-2 fw-semibold text-dark">
+                    Condensed Milk
+                  </td>
+                  <td class="py-2 text-dark">4 cans</td>
+                  <td class="py-2 text-dark">&#8369;48.00</td>
+                  <td class="pe-0 py-2">
+                    <span
+                      class="badge rounded-pill status-badge status-badge--alert"
+                      >5-day Reorder Alert</span
+                    >
+                  </td>
+                </tr>
+                <tr class="border-bottom">
+                  <td class="ps-0 py-2 fw-semibold text-dark">
+                    Evaporated Milk
+                  </td>
+                  <td class="py-2 text-dark">6 cans</td>
+                  <td class="py-2 text-dark">&#8369;38.00</td>
+                  <td class="pe-0 py-2">
+                    <span class="fw-semibold status-text--ok">Okay</span>
+                  </td>
+                </tr>
+                <tr class="border-bottom">
+                  <td class="ps-0 py-2 fw-semibold text-dark">
+                    Flavored Syrups
+                  </td>
+                  <td class="py-2 text-dark">3 bottles</td>
+                  <td class="py-2 text-dark">&#8369;180.00</td>
+                  <td class="pe-0 py-2">
+                    <span class="fw-semibold status-text--ok">Okay</span>
+                  </td>
+                </tr>
+                <tr class="border-bottom">
+                  <td class="ps-0 py-2 fw-semibold text-dark">Fresh Mangoes</td>
+                  <td class="py-2 text-dark">2.5 kg</td>
+                  <td class="py-2 text-dark">&#8369;120/kg</td>
+                  <td class="pe-0 py-2">
+                    <span
+                      class="badge rounded-pill status-badge status-badge--alert"
+                      >5-day Reorder Alert</span
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td class="ps-0 pt-2 pb-0 fw-semibold text-dark">Avocados</td>
+                  <td class="pt-2 pb-0 text-dark">1.2 kg</td>
+                  <td class="pt-2 pb-0 text-dark">&#8369;140/kg</td>
+                  <td class="pe-0 pt-2 pb-0">
+                    <span
+                      class="badge rounded-pill status-badge status-badge--low"
+                      >Low Stock</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Expense Logging -->
+    <div class="col-12 col-lg-5">
+      <div class="card dashboard-card border-0 shadow-sm h-100">
+        <div class="card-body d-flex flex-column justify-content-between">
+          <div>
+            <h2 class="h6 fw-bold mb-3 text-dark">Quick Expense Logging</h2>
+            <div class="d-grid gap-2 mb-3">
+              <button
+                type="button"
+                class="btn preset-expense-btn fw-semibold py-2"
+              >
+                + Log Expense: Tube Ice (&#8369;150)
+              </button>
+              <button
+                type="button"
+                class="btn preset-expense-btn fw-semibold py-2"
+              >
+                + Log Expense: Fresh Mangoes (&#8369;250)
+              </button>
+              <button
+                type="button"
+                class="btn preset-expense-btn fw-semibold py-2"
+              >
+                + Log Expense: Milk Restock (&#8369;400)
+              </button>
+            </div>
+          </div>
+
+          <div>
+            <label
+              for="customExpenseInput"
+              class="form-label small fw-bold text-dark mb-1"
+            >
+              Custom Expense
+            </label>
+            <div class="input-group">
+              <span class="input-group-text bg-white text-secondary"
+                >&#8369;</span
+              >
+              <input
+                id="customExpenseInput"
+                type="number"
+                class="form-control"
+                placeholder="Amount"
+                aria-label="Custom expense amount"
+              />
+              <button
+                type="button"
+                class="btn preset-expense-btn fw-semibold px-3"
+              >
+                Add
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Row 2: Per-Cup Ingredient COGS Breakdown & Recent Stock Activity -->
+  <div class="row g-3">
+    <!-- Per-Cup Ingredient COGS Breakdown -->
+    <div class="col-12 col-lg-6">
+      <div class="card dashboard-card border-0 shadow-sm h-100">
+        <div class="card-body">
+          <h2 class="h6 fw-bold mb-0 text-dark">
+            Per-Cup Ingredient COGS Breakdown
+          </h2>
+          <small class="text-secondary d-block mb-3"
+            >Cost of Goods Sold (COGS) per size</small
+          >
+
+          <div class="cogs-item pb-3 mb-3 border-bottom">
+            <div
+              class="d-flex justify-content-between align-items-baseline flex-wrap gap-1"
+            >
+              <span class="fw-bold text-dark">12oz Drink</span>
+              <span class="small text-dark">
+                COGS: <strong>&#8369;8.50</strong> &bull; Suggested Price:
+                <strong>&#8369;20</strong> &bull; Margin: <strong>57.5%</strong>
+              </span>
+            </div>
+            <div
+              class="progress cogs-bar my-1"
+              role="progressbar"
+              aria-label="12oz Margin"
+              aria-valuenow="58"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div class="progress-bar cogs-bar--green w-50"></div>
+            </div>
+            <small class="text-secondary"
+              >Cup: &#8369;1.20 + Milk: &#8369;2.80 + Fruit/Syrup:
+              &#8369;4.50</small
+            >
+          </div>
+
+          <div class="cogs-item pb-3 mb-3 border-bottom">
+            <div
+              class="d-flex justify-content-between align-items-baseline flex-wrap gap-1"
+            >
+              <span class="fw-bold text-dark">16oz Drink</span>
+              <span class="small text-dark">
+                COGS: <strong>&#8369;11.20</strong> &bull; Suggested Price:
+                <strong>&#8369;25</strong> &bull; Margin: <strong>55.2%</strong>
+              </span>
+            </div>
+            <div
+              class="progress cogs-bar my-1"
+              role="progressbar"
+              aria-label="16oz Margin"
+              aria-valuenow="55"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div class="progress-bar cogs-bar--green w-50"></div>
+            </div>
+            <small class="text-secondary"
+              >Cup: &#8369;1.50 + Milk: &#8369;3.50 + Fruit/Syrup:
+              &#8369;6.20</small
+            >
+          </div>
+
+          <div class="cogs-item">
+            <div
+              class="d-flex justify-content-between align-items-baseline flex-wrap gap-1"
+            >
+              <span class="fw-bold text-dark">22oz Drink</span>
+              <span class="small text-dark">
+                COGS: <strong>&#8369;14.80</strong> &bull; Suggested Price:
+                <strong>&#8369;35</strong> &bull; Margin: <strong>57.7%</strong>
+              </span>
+            </div>
+            <div
+              class="progress cogs-bar my-1"
+              role="progressbar"
+              aria-label="22oz Margin"
+              aria-valuenow="58"
+              aria-valuemin="0"
+              aria-valuemax="100"
+            >
+              <div class="progress-bar cogs-bar--green w-50"></div>
+            </div>
+            <small class="text-secondary"
+              >Cup: &#8369;2.10 + Milk: &#8369;4.70 + Fruit/Syrup:
+              &#8369;8.00</small
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Stock Activity -->
+    <div class="col-12 col-lg-6">
+      <div class="card dashboard-card border-0 shadow-sm h-100">
+        <div class="card-body">
+          <h2 class="h6 fw-bold mb-3 text-dark">Recent Stock Activity</h2>
+          <ul class="list-group list-group-flush gap-2">
+            <li
+              class="list-group-item activity-row rounded-2 border-0 px-3 py-2 text-dark"
+            >
+              -60 cups (16oz) used today
+            </li>
+            <li
+              class="list-group-item activity-row rounded-2 border-0 px-3 py-2 text-dark"
+            >
+              Restocked +24 cans Condensed Milk (Nov 28)
+            </li>
+            <li
+              class="list-group-item activity-row rounded-2 border-0 px-3 py-2 text-dark"
+            >
+              -1.5 kg Fresh Mangoes used today
+            </li>
+            <li
+              class="list-group-item activity-row rounded-2 border-0 px-3 py-2 text-dark"
+            >
+              Logged Exp: &#8369;150 for Tube Ice
+            </li>
+            <li
+              class="list-group-item activity-row rounded-2 border-0 px-3 py-2 text-dark"
+            >
+              Logged Exp: &#8369;200 for Fresh Mangoes
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

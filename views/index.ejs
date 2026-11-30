@@ -2,26 +2,7 @@
 <!-- Navigation Tabs -->
 <%- include("partials/posTabs.ejs") %>
 
-<div class="pos-register-view">
-  <!-- KPI Summary Strip -->
-  <%- include("partials/kpiGrid.ejs") %>
-
-  <!-- Category Filter Pills -->
-  <%- include("partials/categoryFilter.ejs") %>
-
-  <!-- POS Product Grid (2-Column Mobile / 3-Column Tablet+) -->
-  <h2 class="section-heading">Fruit Drinks</h2>
-  <%- include("partials/juiceProductGrid.ejs") %>
-
-  <!-- Creamy Shakes Section -->
-  <h2 class="section-heading">Creamy Shakes</h2>
-  <%- include("partials/shakeGrid.ejs") %>
-
-  <!-- Current Order Cart Card -->
-  <%- include("partials/panel.ejs") %>
-
-  <!-- Daily Analytics & Inventory Snapshot -->
-  <h2 class="section-heading">Daily Analytics &amp; Stock Alerts</h2>
-  <%- include("partials/analytics.ejs") %>
-</div>
+<%- include ("partials/posRegisterView.ejs") %>
+<%- include ("partials/dashboardView.ejs") %>
+<%- include ("partials/productCostView.ejs") %>
 <%- include("partials/footer.ejs") %>

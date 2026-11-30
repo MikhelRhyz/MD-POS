@@ -1,9 +1,19 @@
 const posRegisterView = document.querySelector(".pos-register-view");
 const tabButtons = document.querySelectorAll(".pos-tab-btn");
+const dashboardView = document.querySelector(".dashboard-view");
+const productCostView = document.querySelector(".product-cost-view");
 
 export default function updateView(activeTab) {
   if (posRegisterView) {
     posRegisterView.hidden = activeTab !== "pos-register";
+  }
+
+  if (dashboardView) {
+    dashboardView.hidden = activeTab !== "dashboard";
+  }
+
+  if (productCostView) {
+    productCostView.hidden = activeTab !== "stock-costs";
   }
 }
 

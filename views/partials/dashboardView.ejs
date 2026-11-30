@@ -1,0 +1,227 @@
+<div class="dashboard-view">
+  <main class="container py-3">
+    <!-- Row 1: KPI Cards & Busy Hours Chart -->
+    <div class="row g-3 mb-3">
+      <!-- Left 2x2 KPI Grid -->
+      <div class="col-12 col-lg-6">
+        <div class="row g-3 h-100">
+          <!-- Gross Sales -->
+          <div class="col-6">
+            <div class="card dashboard-card border-0 shadow-sm h-100">
+              <div class="card-body d-flex flex-column justify-content-between">
+                <div class="d-flex justify-content-between align-items-start">
+                  <span class="small fw-semibold text-secondary"
+                    >Gross Sales</span
+                  >
+                  <span class="badge trend-badge">&#8593; 12%</span>
+                </div>
+                <div class="my-1">
+                  <div class="kpi-figure fw-bold text-dark">&#8369;3,450</div>
+                  <small class="text-success fw-semibold">vs yesterday</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Net Profit -->
+          <div class="col-6">
+            <div
+              class="card dashboard-card dashboard-card--highlight border-0 shadow-sm h-100"
+            >
+              <div class="card-body d-flex flex-column justify-content-between">
+                <span class="small fw-bold text-dark">Net Profit</span>
+                <div class="my-1">
+                  <div class="kpi-figure fw-bold text-dark">&#8369;1,980</div>
+                  <small class="text-secondary d-block lh-sm">
+                    Based on deduction of cup/ingredient COGS and a &#8369;150
+                    Ice Restock
+                  </small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cups Sold -->
+          <div class="col-6">
+            <div class="card dashboard-card border-0 shadow-sm h-100">
+              <div class="card-body d-flex flex-column justify-content-between">
+                <span class="small fw-semibold text-secondary">Cups Sold</span>
+                <div class="my-1">
+                  <div class="kpi-figure fw-bold text-dark">
+                    112 <span class="fs-6 fw-semibold">cups</span>
+                  </div>
+                  <small class="text-secondary"
+                    >45 12oz | 52 16oz | 15 22oz</small
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Logged Expenses -->
+          <div class="col-6">
+            <div
+              class="card dashboard-card dashboard-card--highlight border-0 shadow-sm h-100"
+            >
+              <div class="card-body d-flex flex-column justify-content-between">
+                <span class="small fw-bold text-dark">Logged Expenses</span>
+                <div class="my-1">
+                  <div class="kpi-figure fw-bold text-dark">&#8369;350</div>
+                  <small class="text-secondary">Ice &amp; Fresh Mangoes</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Busy Hours Chart -->
+      <div class="col-12 col-lg-6">
+        <div class="card dashboard-card border-0 shadow-sm h-100">
+          <div class="card-body d-flex flex-column justify-content-between">
+            <div>
+              <h2 class="h6 fw-bold mb-0 text-dark">Busy Hours</h2>
+              <small class="text-secondary">Hourly Sales</small>
+            </div>
+
+            <div class="hourly-chart-grid mt-4 pt-3">
+              <div class="chart-col">
+                <div class="chart-bar chart-bar--amber bar-h-35"></div>
+                <span class="chart-time">10 AM</span>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar chart-bar--amber bar-h-40"></div>
+                <span class="chart-time">11 AM</span>
+              </div>
+              <div class="chart-col">
+                <span class="chart-callout"
+                  >12 PM<br />noon rush<br /><strong>&#8369;850</strong></span
+                >
+                <div class="chart-bar chart-bar--blue bar-h-70"></div>
+                <span class="chart-time fw-semibold text-dark">12 PM</span>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar chart-bar--amber bar-h-50"></div>
+                <span class="chart-time">1 PM</span>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar chart-bar--amber bar-h-55"></div>
+                <span class="chart-time">2 PM</span>
+              </div>
+              <div class="chart-col">
+                <span class="chart-callout"
+                  >3 PM<br />merienda rush<br /><strong
+                    >&#8369;1,200</strong
+                  ></span
+                >
+                <div class="chart-bar chart-bar--navy bar-h-100"></div>
+                <span class="chart-time fw-semibold text-dark">3 PM</span>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar chart-bar--blue bar-h-85"></div>
+                <span class="chart-time">4 PM</span>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar chart-bar--amber bar-h-40"></div>
+                <span class="chart-time">6 PM</span>
+              </div>
+              <div class="chart-col">
+                <div class="chart-bar chart-bar--amber bar-h-25"></div>
+                <span class="chart-time">7 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Row 2: Top-Sellers & Shift Activity -->
+    <div class="row g-3">
+      <!-- Top-Sellers & Profit Margins -->
+      <div class="col-12 col-lg-6">
+        <div class="card dashboard-card border-0 shadow-sm h-100">
+          <div class="card-body">
+            <h2 class="h6 fw-bold mb-3 text-dark">
+              Top-Sellers &amp; Profit Margins
+            </h2>
+            <div class="table-responsive">
+              <table class="table table-borderless align-middle mb-0">
+                <tbody>
+                  <tr class="border-bottom">
+                    <td class="ps-0 py-2">
+                      <div class="fw-semibold text-dark">
+                        Mango Juice (16oz)
+                      </div>
+                      <small class="text-secondary">48 sold</small>
+                    </td>
+                    <td class="pe-0 py-2 text-end fw-semibold text-dark">
+                      48 sold (&#8369;1,200 / 55%)
+                    </td>
+                  </tr>
+                  <tr class="border-bottom">
+                    <td class="ps-0 py-2">
+                      <div class="fw-semibold text-dark">
+                        Mango Graham Oreo (16oz)
+                      </div>
+                      <small class="text-secondary">26 sold</small>
+                    </td>
+                    <td class="pe-0 py-2 text-end fw-semibold text-dark">
+                      26 sold (&#8369;1,170 / 48%)
+                    </td>
+                  </tr>
+                  <tr class="border-bottom">
+                    <td class="ps-0 py-2">
+                      <div class="fw-semibold text-dark">
+                        Watermelon Palamig (16oz)
+                      </div>
+                      <small class="text-secondary">24 sold</small>
+                    </td>
+                    <td class="pe-0 py-2 text-end fw-semibold text-dark">
+                      24 sold (&#8369;600 / 62%)
+                    </td>
+                  </tr>
+                  <tr>
+                    <td class="ps-0 pt-2 pb-0">
+                      <div class="fw-semibold text-dark">
+                        Avocado Shake (22oz)
+                      </div>
+                    </td>
+                    <td class="pe-0 pt-2 pb-0 text-end fw-semibold text-dark">
+                      14 sold (&#8369;840 / 45%)
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Shift Activity -->
+      <div class="col-12 col-lg-6">
+        <div class="card dashboard-card border-0 shadow-sm h-100">
+          <div class="card-body">
+            <h2 class="h6 fw-bold mb-3 text-dark">Shift Activity</h2>
+            <ul class="list-group list-group-flush gap-2">
+              <li
+                class="list-group-item activity-row rounded-2 border-0 px-3 py-2 text-dark"
+              >
+                Recent Cash drop: &#8369;1,000 to drop box (3:30 PM)
+              </li>
+              <li
+                class="list-group-item activity-row rounded-2 border-0 px-3 py-2 text-dark"
+              >
+                Order #103 paid via GCash
+              </li>
+              <li
+                class="list-group-item activity-row rounded-2 border-0 px-3 py-2 text-dark"
+              >
+                Expense Log: -&#8369;200 (Tube Ice &amp; straws)
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
